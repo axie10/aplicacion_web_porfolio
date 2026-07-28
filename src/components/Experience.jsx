@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
 import { experience } from "../data/content";
+import SectionKicker from "./SectionKicker";
 import "./Experience.css";
 
 export default function Experience() {
   return (
     <section id="experience">
-      <span className="section-kicker">02 · Experience</span>
+      <SectionKicker index="0x02" label="Experience" />
       <h2 className="section-title">Where I've worked</h2>
 
       <div className="timeline">

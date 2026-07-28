@@ -1,7 +1,14 @@
 import { Suspense, lazy } from "react";
 import { motion } from "framer-motion";
-import { FiArrowDown, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
-import { profile } from "../data/content";
+import {
+  FiArrowDown,
+  FiDownload,
+  FiGithub,
+  FiLinkedin,
+  FiMail,
+} from "react-icons/fi";
+import { profile, roles } from "../data/content";
+import Typewriter from "./Typewriter";
 import "./Hero.css";
 
 const NetworkScene = lazy(() => import("./NetworkScene"));
@@ -30,7 +37,9 @@ export default function Hero() {
         <h1 className="hero__title">
           Hi, I'm <span className="gradient-text">{profile.name}</span>
         </h1>
-        <p className="hero__subtitle">{profile.title}</p>
+        <p className="hero__subtitle">
+          <Typewriter words={roles} />
+        </p>
 
         <p className="hero__desc">
           Software Engineer building secure, gas-optimized decentralized
@@ -44,6 +53,9 @@ export default function Hero() {
           </a>
           <a href="#contact" className="btn btn-ghost">
             Get in Touch
+          </a>
+          <a href="/CV_JoséManuelMosqueteAbreu.pdf" download className="btn btn-ghost">
+            <FiDownload /> Download CV
           </a>
         </div>
 

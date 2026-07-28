@@ -179,6 +179,20 @@ export const education = [
   },
 ];
 
+export const stats = [
+  { value: 3.5, suffix: "+", label: "Years in Software Engineering" },
+  { value: 10, suffix: "+", label: "Blockchain Projects Built" },
+  { value: 19, suffix: "+", label: "Blockchain Tools & Standards" },
+  { value: 5, suffix: "", label: "Certifications Earned" },
+];
+
+export const roles = [
+  "Blockchain Engineer",
+  "Solidity Developer",
+  "Smart Contract Engineer",
+  "Frontend Engineer (Angular / React)",
+];
+
 export const certifications = [
   "Certified Junior Angular Developer",
   "Angular — Formularios: Curso Intensivo",

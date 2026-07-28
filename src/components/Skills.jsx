@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
 import { skills } from "../data/content";
+import SectionKicker from "./SectionKicker";
 import "./Skills.css";
 
 export default function Skills() {
   return (
     <section id="skills">
-      <span className="section-kicker">03 · Skills</span>
+      <SectionKicker index="0x03" label="Skills" />
       <h2 className="section-title">Tech I work with</h2>
 
       <div className="skills-grid">
@@ -21,7 +22,7 @@ export default function Skills() {
             <h3>{group.category}</h3>
             <div className="skills-card__tags">
               {group.items.map((item) => (
-                <span key={item} className="pill">
+                <span key={item} className="pill pill--tag">
                   {item}
                 </span>
               ))}

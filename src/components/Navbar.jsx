@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { FiSun, FiMoon, FiMenu, FiX } from "react-icons/fi";
 import { useTheme } from "../context/ThemeContext";
+import NetworkTicker from "./NetworkTicker";
 import "./Navbar.css";
 
 const LINKS = [
@@ -40,6 +41,7 @@ export default function Navbar() {
       </nav>
 
       <div className="navbar__actions">
+        <NetworkTicker />
         <button
           type="button"
           className="navbar__theme-btn"

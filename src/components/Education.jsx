@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { FiAward } from "react-icons/fi";
 import { education } from "../data/content";
+import SectionKicker from "./SectionKicker";
 import "./Education.css";
 
 export default function Education() {
   return (
     <section id="education">
-      <span className="section-kicker">05 · Education</span>
+      <SectionKicker index="0x05" label="Education" />
       <h2 className="section-title">Education & training</h2>
 
       <div className="education-list">

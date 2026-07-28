@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { profile } from "../data/content";
+import SectionKicker from "./SectionKicker";
 import "./Contact.css";
 
 export default function Contact() {
   return (
     <section id="contact">
-      <span className="section-kicker">07 · Contact</span>
+      <SectionKicker index="0x07" label="Contact" />
       <h2 className="section-title">Let's build something</h2>
 
       <motion.div

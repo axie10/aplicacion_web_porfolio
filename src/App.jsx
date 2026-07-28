@@ -1,4 +1,8 @@
 import { ThemeProvider } from "./context/ThemeContext";
+import BootLoader from "./components/BootLoader";
+import CyberBackground from "./components/CyberBackground";
+import CursorGlow from "./components/CursorGlow";
+import ScrollProgress from "./components/ScrollProgress";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -13,6 +17,10 @@ import Footer from "./components/Footer";
 function App() {
   return (
     <ThemeProvider>
+      <BootLoader />
+      <ScrollProgress />
+      <CyberBackground />
+      <CursorGlow />
       <Navbar />
       <Hero />
       <About />

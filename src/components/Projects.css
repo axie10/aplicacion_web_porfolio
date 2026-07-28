@@ -5,9 +5,53 @@
 }
 
 .project-card {
-  padding: 2rem;
+  padding: 0;
   display: flex;
   flex-direction: column;
+}
+
+.project-card__terminal {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.2rem;
+  border-bottom: 1px solid var(--surface-border);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+:root[data-theme="light"] .project-card__terminal {
+  background: rgba(10, 15, 30, 0.03);
+}
+
+.project-card__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.project-card__dot--a {
+  background: #ff5c5c;
+}
+
+.project-card__dot--b {
+  background: #ffbd44;
+}
+
+.project-card__dot--c {
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+
+.project-card__filename {
+  margin-left: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.project-card__body {
+  padding: 1.8rem 2rem 2rem;
 }
 
 .project-card__icon {
