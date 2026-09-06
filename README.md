@@ -1,6 +1,6 @@
-# José Manuel Mosquete Abreu — Portfolio
+# Manu — Portfolio
 
-Personal portfolio site for **José Manuel Mosquete Abreu**, Blockchain
+Personal portfolio site for **Manu**, Blockchain
 Engineer & Solidity Developer, built to present his background and
 projects to recruiters.
 

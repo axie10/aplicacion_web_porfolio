@@ -1,5 +1,5 @@
 export const profile = {
-  name: "José Manuel Mosquete Abreu",
+  name: "Manu",
   title: "Blockchain Engineer · Solidity & Smart Contract Developer",
   location: "Cáceres, Spain (Open to Remote)",
   email: "jmma1995@gmail.com",
